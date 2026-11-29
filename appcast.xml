@@ -9,6 +9,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>1.4.0</title>
+            <pubDate>Sun, 29 Nov 2026 05:46:20 -0800</pubDate>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 1.4.0 (130)</h2>
+<!-- summary: Rearrange cards from the Tab Rail, find text on any page, and make the Start Page your own — with a smoother profile switch and quieter menus. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Reorder cards from the Tab Rail.</strong> Press and drag a favicon to a new place; the Spatial Canvas follows. Pages keep their state, scroll position, zoom and history, and the order is kept per profile across restarts.</li>
+<li><strong>Find on Page (⌘F).</strong> Searches the active card as you type; Return / ⇧Return or ⌘G / ⇧⌘G move between matches, Escape closes it.</li>
+<li><strong>Customizable Start Page shortcuts</strong> (the Customize Shortcuts button beside them, or Settings → Start Page): rename, add, remove and reorder them, per profile; Restore Defaults brings back the standard set. Release Notes is a new default shortcut, and its page is named “Release Notes” in the address capsule.</li>
+<li><strong>Smoother profile switching.</strong> Moving between profiles is now a symmetric vertical push in both directions.</li>
+<li>Horizontal swipes in the lower part of the window move only the Spatial Canvas; a zoomed-in page underneath no longer scrolls along.</li>
+<li>Long announcements no longer overlap the Start Page shortcuts in smaller windows; long messages scroll.</li>
+<li>Simpler menus: the card’s More menu and the Hub no longer repeat commands that are on the card itself. Fill Password is now in the Edit menu (⇧⌘A).</li>
+<li>Cards sit slightly closer together.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v1.4.0-130/Ataraxia-1.4.0-130.zip" length="4348986" type="application/octet-stream" sparkle:edSignature="WfSBNQ4mgfX7B8thd+b/OYwlgO837Iwe7dOupI390gohA0GvgOgEvD2CxHruv8MBvR+59XgbfZxiPy8NYN9lDA=="/>
+        </item>
+        <item>
             <title>1.3.0</title>
             <pubDate>Thu, 26 Nov 2026 00:57:43 -0800</pubDate>
             <sparkle:version>127</sparkle:version>
@@ -82,6 +105,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: bvkH6b50ns7KJ2T8FJVkq8XaTDffRKZpjDDYEbSfwTmQZLKYDWNZNAtUu02MD09aVnVqWp11+qLYScobzpeTCQ==
-length: 6966
+edSignature: LliyK2TyrfF2RemCJCA746Qdpzf5Gs7tNPkQqzHqOY3ESE8aflLebPeLwz1ww+bz9wQ0j2/Cc8zdnr6A737MAg==
+length: 9385
 -->
