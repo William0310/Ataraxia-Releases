@@ -9,6 +9,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>1.5.1</title>
+            <pubDate>Wed, 02 Dec 2026 14:54:58 -0800</pubDate>
+            <sparkle:version>134</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 1.5.1 (134)</h2>
+<!-- summary: Links for other apps (Zoom, Teams, Slack, Mail and others) open in those apps after you confirm; the Hub button opens Downloads while files download; the Hub is a native popover. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Links for other apps.</strong> When a website asks to open another app (for example “Launch Meeting” on a Zoom page, or links for Microsoft Teams, Slack, Spotify, Mail or FaceTime), Ataraxia asks first in a sheet that names the website and the app macOS uses for that link, with the app’s icon. Open hands the link to that app; Cancel does nothing. The page, the card, the profile and Immersive mode stay as they are, and no empty card is left behind. If no app on your Mac opens the link, Ataraxia says so. Frames from other websites inside a page cannot ask, and a page that repeats the request is asked about only once.</li>
+<li><strong>Downloads from the Hub button.</strong> While a download is running, and for 15 seconds after one finishes, the Hub button opens Downloads directly; ← Ataraxia Hub goes back to the menu. Otherwise it opens the Hub menu as before. Nothing opens by itself.</li>
+<li><strong>The Hub is a native popover</strong>, like Customize Page: it points at the Hub button and has the system’s own shadow, which is no longer cut off at the edges.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v1.5.1-134/Ataraxia-1.5.1-134.zip" length="4619559" type="application/octet-stream" sparkle:edSignature="ecM2ZOc/tS1UXMxaKNW1Zd+QdpDHgOUW/Kx5jsncxjomgqAvGUsoAG/e0O6IO7AskoOlnhjYuL6kTav5HrvAAw=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <pubDate>Wed, 02 Dec 2026 12:14:09 -0800</pubDate>
             <sparkle:version>133</sparkle:version>
@@ -127,6 +145,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: cSNKzLqQpSlb0v1hJ5y9+HRCgvrOcLZIuVmJmfh20zzCvduvd8eXpxxijrRzWy7CSCRnbRbt6//mVCMBmbQTBg==
-length: 12477
+edSignature: ot1jxVeNs9LTghLZRJb9VSDr0fBq0077RzpRU2RELJlEk0rWiXsoDv30MQDiKjvFp0nlWPOrzBexajKTeiJjCw==
+length: 14697
 -->
