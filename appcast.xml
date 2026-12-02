@@ -9,6 +9,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>1.5.0</title>
+            <pubDate>Wed, 02 Dec 2026 12:14:09 -0800</pubDate>
+            <sparkle:version>133</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 1.5.0 (133)</h2>
+<!-- summary: Customize Page hides parts of websites and changes how they look; Ataraxia can be your default browser; a simpler card toolbar with a bookmark star; cards resize from both edges. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Customize Page.</strong> The new <strong>Customize Page</strong> button in each card’s toolbar hides parts of a website (point at an element and click; ↑ ↓ choose a larger or smaller one; Esc to finish) or changes how it looks: Original, Light or Dark theme, font, text size, weight, line height, and background, text, link and accent colors. Changes show at once and can be undone, turned off or reset. Ataraxia remembers them for that website in that profile; other websites and profiles are unaffected. Sign-in and payment fields are never hidden. Settings → Profiles lists the customized websites of the profile in front.</li>
+<li><strong>Bookmark star.</strong> A star at the end of the address capsule bookmarks the card’s page; a filled star edits or removes the bookmark. ⌘D and the Bookmarks manager in Ataraxia Hub work as before.</li>
+<li><strong>Simpler More menu.</strong> Copy Address and Open in New Card have been removed from it.</li>
+<li><strong>Resizing cards.</strong> A card can now be resized from its left edge too, and both handles appear from a wider area near the edge, so they are easier to reach.</li>
+<li><strong>Default web browser.</strong> Ataraxia now appears in System Settings → Desktop &amp; Dock → Default web browser. Settings → General shows whether it is your default, with a Make Default… button that macOS asks you to confirm. Ataraxia never changes this on its own and never asks at launch.</li>
+<li><strong>Links from other apps</strong> open as new cards next to the active one, in the profile in front, without replacing any page. An empty Start Page card in front is used instead of adding another card. Several links open in order, and links that arrive while Ataraxia starts open once your cards are restored. Only web addresses (http and https) and local HTML files are accepted.</li>
+<li><strong>⌘N</strong> now opens a new card too, like <strong>⌘T</strong> (File → New Card).</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v1.5.0-133/Ataraxia-1.5.0-133.zip" length="4617079" type="application/octet-stream" sparkle:edSignature="PqkC8VR4fSTIihGlWGSaGk+AlEKQMrmy8+8nhAEvpULunnKAjPlWITkCq+LLWkZez5W0iWDXFi28hQbjaoR9Ag=="/>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Sun, 29 Nov 2026 05:46:20 -0800</pubDate>
             <sparkle:version>130</sparkle:version>
@@ -105,6 +127,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: LliyK2TyrfF2RemCJCA746Qdpzf5Gs7tNPkQqzHqOY3ESE8aflLebPeLwz1ww+bz9wQ0j2/Cc8zdnr6A737MAg==
-length: 9385
+edSignature: cSNKzLqQpSlb0v1hJ5y9+HRCgvrOcLZIuVmJmfh20zzCvduvd8eXpxxijrRzWy7CSCRnbRbt6//mVCMBmbQTBg==
+length: 12477
 -->
