@@ -9,6 +9,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Fri, 04 Dec 2026 09:01:51 -0800</pubDate>
+            <sparkle:version>140</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 1.6.0 (140)</h2>
+<!-- summary: A warmer, quieter Ataraxia: Ataraxia’s own line icons, a faint paper canvas, softer ink and a calmer Rail — plus Pinned Tabs and Match Canvas. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Pinned Tabs.</strong> Right-click a card in the Rail and choose Pin Tab: it moves above a thin divider at the top of the Rail and to the front of the canvas, with its page, history, scroll position and width untouched. Pinned cards can’t be closed by accident — the close button and ⌘W are off for them until you choose Unpin Tab. They are saved with each profile and come back after a restart.</li>
+<li><strong>Ataraxia’s own icons.</strong> The card toolbar (Back, Forward, Reload and Stop, More, Close), the Hub, Bookmarks, History, Downloads, Customize Page, Profiles and Pin/Unpin now use Ataraxia’s own line icons: soft, rounded and quiet, in the same colours and states as before. Security indicators and website icons are unchanged.</li>
+<li><strong>Paper Texture.</strong> The canvas has a very faint cotton-paper surface — a fine grain and a gentle, irregular variation, drawn by Ataraxia itself. Settings → Appearance → Paper Texture turns it off or changes each layer’s strength. It isn’t used in Immersive Mode, on controls or on websites.</li>
+<li><strong>Warm Ink.</strong> Text on Ataraxia’s own ivory surfaces — the Start Page greeting, hint, shortcut labels and announcements, and the welcome screens — uses a softer, printed-ink palette. Glass controls, Settings, Immersive Mode, Dark Mode and Increase Contrast keep the system’s own colours.</li>
+<li><strong>Calmer Rail.</strong> The tab Rail uses the standard Liquid Glass instead of the clearest variant, so pages passing underneath are less distracting. Favicons and controls are unchanged.</li>
+<li><strong>Match Canvas.</strong> Customize Page → Background → Match Canvas gives a website’s page background Ataraxia’s canvas colour — the background only: text, links, buttons, borders and the site’s own panels keep their look. For that website and profile only; reset the background (or Undo) to return to the website’s own. Sites that paint their own full-page panels may show little change.</li>
+<li><strong>Firefox add-ons.</strong> Settings → Extensions → Install from File… also accepts a Firefox add-on (.xpi), checked like any .zip.</li>
+<li><strong>Immersive Mode in full screen.</strong> In full screen there is no desktop behind the window, so Ataraxia uses its normal canvas there and turns Immersive Mode back on when you leave full screen. Your setting is kept; the Hub’s Immersive Mode switch is off and unavailable while in full screen.</li>
+<li><strong>Hub arrow.</strong> The Hub now points at the Hub button from the button’s top, so its arrow stays clear of the Hub’s rounded corner near the bottom of the screen or in full screen.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v1.6.0-140/Ataraxia-1.6.0-140.zip" length="4693177" type="application/octet-stream" sparkle:edSignature="9fxxvy+RFXnwsEqImibehtl4mMcg5VSPRoyMfDxPG+hd6tIEPAqj2XWpMALRZMmDo9w750/iVvSeNu0TAbNIBg=="/>
+        </item>
+        <item>
             <title>1.5.1</title>
             <pubDate>Wed, 02 Dec 2026 14:54:58 -0800</pubDate>
             <sparkle:version>134</sparkle:version>
@@ -145,6 +169,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ot1jxVeNs9LTghLZRJb9VSDr0fBq0077RzpRU2RELJlEk0rWiXsoDv30MQDiKjvFp0nlWPOrzBexajKTeiJjCw==
-length: 14697
+edSignature: I2KLYQDRyY6VY7yl9zFrSBhQcAA3msIrjk4GuSpwhCn05WCD0E4xGe8b8GwdyPU3AYhghtuFKVal7ctSL0ycBg==
+length: 18483
 -->
