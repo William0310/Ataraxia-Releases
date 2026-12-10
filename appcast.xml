@@ -9,6 +9,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Thu, 10 Dec 2026 09:48:53 -0800</pubDate>
+            <sparkle:version>144</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 1.7.1 (144)</h2>
+<!-- summary: New Start Page cards open calmly, and the PDF viewer's Download button now saves the PDF. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Start Pages open whole.</strong> A new card — from the + button, ⌘T or ⌘N — and a Start Page restored when Ataraxia opens now show the full Start Page with the address capsule at rest. The search rises to the centre only when you ask for it: click the address capsule or press ⌘L.</li>
+<li><strong>Download in the PDF viewer.</strong> The Download button in the built-in PDF viewer (the bar that appears at the bottom of a PDF, next to the zoom buttons) now saves the PDF. It goes where your other downloads go — or asks where, if you chose “Ask where to save each file” — and appears in Downloads in the Hub, in the profile you’re using. The file is exactly the document you’re viewing, so PDFs from sites you’re signed in to save too.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v1.7.1-144/Ataraxia-1.7.1-144.zip" length="4736878" type="application/octet-stream" sparkle:edSignature="yddzBVMrXfBuOexWZN2FYLkH1RPEEft+nEkYcksKh5PK5Ypz/yxSKNw7VE8npYe8EbpVxplFo/O5jGaMlSiVAA=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Sat, 05 Dec 2026 00:07:59 -0800</pubDate>
             <sparkle:version>142</sparkle:version>
@@ -190,6 +207,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: t/8FOKFCJ8xkSD2R3UWten+LuiDwkecQax1cPkCmjIfbWYKIZP8+tLYXgtAHH4o0n6uuL+H6vlUqY5EXz7G9DQ==
-length: 21620
+edSignature: 6n/27mdkQQ5wq0T0honLKFOVqD7NYl5MlkzCUWV9QjELi79wMpq4y7vcfn7aysN39O5gzRsp6yZXgZivZ2FPAQ==
+length: 23429
 -->
