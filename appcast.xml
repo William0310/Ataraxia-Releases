@@ -9,6 +9,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>1.10.0</title>
+            <pubDate>Fri, 11 Dec 2026 15:21:33 -0800</pubDate>
+            <sparkle:version>167</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 1.10.0 (167)</h2>
+<!-- summary: Introducing Floating Tray: move files effortlessly between webpages, plus a more connected download experience. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Introducing Floating Tray.</strong> Move files effortlessly between webpages. Collect downloads, images and documents in a floating workspace, then drag them directly into another webpage without leaving Ataraxia. Floating Tray features native Liquid Glass with an internal chromatic effect and is available directly from Ataraxia Hub.</li>
+<li><strong>A more connected download experience.</strong> When a download starts, a notification beside the Downloads button asks whether to add the file to Floating Tray; the file is added only if you choose Yes within 15 seconds. A new spatial animation guides each download toward the Downloads manager (it is replaced by a simple highlight when Reduce Motion is on).</li>
+<li><strong>Refined spatial layout.</strong> In Emphasize and Elevated, the browser controls now sit closer to the webpage, while the Spatial Canvas layout, page sizes and card spacing stay exactly as before.</li>
+<li><strong>Interaction improvements.</strong> Floating Tray follows the pointer precisely while you move it, stays inside the window, and welcomes new files with a gentle animation.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v1.10.0-167/Ataraxia-1.10.0-167.zip" length="4868041" type="application/octet-stream" sparkle:edSignature="c1RfVVHF3BBXkIWa93irlIxaoszAOsSG0yGofoZOKi7rpgcg/v+BOdBptp8050yDxtJtR1BDeZQZ51hkRvMcAg=="/>
+        </item>
+        <item>
             <title>1.9.0</title>
             <pubDate>Fri, 11 Dec 2026 12:28:16 -0800</pubDate>
             <sparkle:version>162</sparkle:version>
@@ -246,6 +265,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 7mUDHZO8o2CYUpDCd4vH9eFAPwM96vcOAxdjgCSSSKB8Kl24CcaNpqcPdrkHzr1NQjNwJs1ZsZCpQV0KfVsoAQ==
-length: 27883
+edSignature: IK6f4ZLB6aowZRqXfLC8fGaeKuZaV39EBY+DG/+mKerqm40/j2TdA0LmIFc2m5XBEcuqxoBo3IhUs+9ImHQkCQ==
+length: 30073
 -->
