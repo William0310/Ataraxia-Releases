@@ -6,9 +6,9 @@ This beta is **signed by its developer but not notarized by Apple**, so macOS as
 you open it. You never need to turn off any macOS security setting.
 
 ## 1. Install
-1. Download **Ataraxia-1.11.0-172.dmg** from the [latest release](https://github.com/William0310/Ataraxia-Releases/releases/latest).
-2. Optional: check the download. In Terminal, `shasum -a 256 ~/Downloads/Ataraxia-1.11.0-172.dmg` should print
-   `80637dad849c694f92b619cce81cee9487bd1f57063e7ca8328783765a8605a1`.
+1. Download **Ataraxia-2.0.0-176.dmg** from the [latest release](https://github.com/William0310/Ataraxia-Releases/releases/latest).
+2. Optional: check the download. In Terminal, `shasum -a 256 ~/Downloads/Ataraxia-2.0.0-176.dmg` should print
+   `bb897ab8da216f84e5dd4b30968d1bd381cf9046004d14d3f9b203384697c2c5`.
 3. Open the DMG and drag **Ataraxia** onto **Applications**. Eject the DMG. Always open Ataraxia from Applications, not from the DMG or Downloads: updates can only be installed there.
 
 ## 2. Open it the first time
