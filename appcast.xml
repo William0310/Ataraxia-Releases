@@ -9,6 +9,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Signed updates for Ataraxia.</description>
         <language>en</language>
         <item>
+            <title>2.0.0</title>
+            <pubDate>Sat, 19 Dec 2026 16:57:34 -0800</pubDate>
+            <sparkle:version>176</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Ataraxia 2.0.0 (176)</h2>
+<!-- summary: Overview: step back and see every page in every Profile at once, then zoom straight into the one you want. -->
+<p>Signed with an Apple Development certificate; <strong>not notarized by Apple</strong>. Apple Silicon, macOS 26 or later.</p>
+<ul>
+<li><strong>Overview.</strong> Click the new planet at the top of the Tab Rail, press ⌥⌘O, choose View → Overview or pinch in on the trackpad, and the window zooms out to show all your pages. Each Profile is a row, in its own page order. Click a page, or select it and press Return or pinch out, to zoom straight into it, switching Profile when needed. Press Escape or click the planet again to return exactly where you were.</li>
+<li><strong>Moving around.</strong> Scroll with two fingers to pan across and between rows, or use the arrow keys. Your pages, scroll positions and anything you have typed stay just as they were, and each Profile stays fully separate.</li>
+<li><strong>Your choice of Overview.</strong> Settings → Appearance → Overview Mode lets you see every Profile (Global, the default) or only the current one (Spatial). With a single Profile, Overview shows that Profile's pages.</li>
+<li><strong>Tidy titles.</strong> Page titles in Overview stay neatly within their page and end with “…” when they are long. The full title appears when you hover.</li>
+<li><strong>Adaptive Ambient Glow by default.</strong> Emphasize and Amorphous now light the space around the page in the colour of the site you are reading. If you never changed your glow, it switches to Adaptive; a colour you chose yourself is kept. RGB, the fixed colours and Off are still in Settings → Appearance. Elevated still has no glow.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/William0310/Ataraxia-Releases/releases/download/v2.0.0-176/Ataraxia-2.0.0-176.zip" length="5331560" type="application/octet-stream" sparkle:edSignature="i/4SKkW9pGJvTWIlKFJpRgfFPfwF17rZvKfv2XxYoEhz0iqE6kg05mGYEiPwCJgZOO6XieEijZ2XxnI1eXDmBQ=="/>
+        </item>
+        <item>
             <title>1.11.0</title>
             <pubDate>Fri, 18 Dec 2026 20:56:58 -0800</pubDate>
             <sparkle:version>172</sparkle:version>
@@ -284,6 +304,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: xLDUiWYG03H3F3yNaSsoWcP1FQRY9ePDizMRvX/VP5eOdII66Uo0skm64EhrLzHldKlG2h12w3nNxobFCI4oBQ==
-length: 32164
+edSignature: u4CTT6x9usscJXpRuC0UkTTHzaKXwqDQp8guKdZN/F6ofHV/p/H3lRQNNCqxsMDRUhjdutXDkr+y1vcNUPnXBw==
+length: 34655
 -->
